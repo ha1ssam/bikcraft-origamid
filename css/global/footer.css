@@ -21,7 +21,7 @@
 .footer-contato li:nth-child(even):after {
     content: "";
     display: block;
-    width: 22.5rem;
+    max-width: 22.5rem;
     height: 2px;
     background-color: var(--cor-11);
     margin-top: 1rem;
@@ -52,7 +52,6 @@
 
     .footer {
         grid-template-columns: 1fr 1fr;
-        text-align: center;
     }
 }
 
